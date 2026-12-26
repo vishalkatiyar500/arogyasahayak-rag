@@ -45,3 +45,16 @@ Google Gemini Flash (temperature = 0.1, automatic fallback chain)
         │
         ▼
 Streamlit UI (Grounded Answer + Latency Telemetry + Expandable Source Chunks)
+
+---
+
+## ⚠️ Disclaimer
+
+This project is built for educational, portfolio, and informational decision-support purposes using publicly available policy guidelines and indicative catalog data. It does not constitute medical, legal, or insurance advice—verify final treatment rates, eligibility, and grievances with an authorized healthcare provider or on-duty Ayushman Mitra.
+
+---
+
+## 👤 Author
+
+**Vishal Katiyar**  
+MBA (Business Analytics), University of Hyderabad  
