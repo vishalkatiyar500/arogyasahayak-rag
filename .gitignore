@@ -1,0 +1,14 @@
+# Secrets & API Keys (NEVER push these)
+.env
+
+# Python Virtual Environment & Cache
+venv/
+__pycache__/
+*.py[cod]
+
+# Local Vector Database (auto-rebuilt from data/ on startup)
+vector_store/
+
+# OS / Editor files
+.vscode/
+.DS_Store

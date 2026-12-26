@@ -1,0 +1,11 @@
+Query ID,Category,Question,Expected Source,Source Hit@6,Keyword Recall,Context Precision,Faithfulness,Answer Relevance,Latency (s)
+Q1,Anti-Fraud & Grievance,"An empanelled hospital is demanding a Rs 20,000 cash deposit before gallbladder surgery. What should I do?",pmjay_guidelines.txt,1.0,1.0,1.0,1.0,1.0,11.52
+Q2,Surgical Package Rate,"Is Coronary Angioplasty with Drug Eluting Stent covered under PM-JAY, and what is the package rate?",pmjay_packages.csv,1.0,1.0,0.33,0.95,1.0,3.22
+Q3,Generic Drug Savings,What is the Jan Aushadhi price for Atorvastatin 10mg compared to branded market price?,jan_aushadhi_catalog.csv,1.0,1.0,0.17,1.0,1.0,3.48
+Q4,Multi-Drug Comparison,Compare Jan Aushadhi prices vs branded prices for Metformin 500mg and Pantoprazole 40mg.,jan_aushadhi_catalog.csv,1.0,1.0,0.33,1.0,1.0,11.2
+Q5,Senior Citizen Eligibility,Are senior citizens above 70 years eligible for Ayushman Bharat regardless of family income?,pmjay_guidelines.txt,1.0,1.0,0.17,0.75,1.0,4.43
+Q6,Out-of-Scope Guardrail,Does PM-JAY cover routine standalone OPD checkups or cosmetic plastic surgery?,pmjay_guidelines.txt,1.0,1.0,0.17,1.0,1.0,44.3
+Q7,Emergency SOS Turnaround,Within how many hours must an admitted patient SOS grievance and a cash demand complaint be resolved under official NHA CGRMS guidelines?,nha_cgrms_official_circular.txt,1.0,1.0,0.33,1.0,1.0,19.29
+Q8,Grievance Appeal & Re-open,How many days does a beneficiary have to reopen a closed grievance on CGRMS and what is the appeal hierarchy?,nha_cgrms_official_circular.txt,1.0,1.0,0.5,1.0,1.0,16.41
+Q9,Orthopedic & General Surgery,What are the PM-JAY package codes and indicative rates for Total Knee Replacement and Laparoscopic Cholecystectomy?,pmjay_packages.csv,1.0,0.5,0.5,1.0,1.0,14.44
+Q10,Antibiotic & Gastro Savings,What are the Jan Aushadhi prices and savings percentages for Azithromycin 500mg and Omeprazole 20mg?,jan_aushadhi_catalog.csv,1.0,1.0,0.33,1.0,1.0,3.74

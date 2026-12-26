@@ -1,0 +1,18 @@
+OFFICIAL SOURCE: National Health Authority (NHA) - Ayushman Bharat PM-JAY Central Grievance Redressal Management System (CGRMS) & Operational Guidelines (https://cgrms.pmjay.gov.in / https://hem.nha.gov.in/GrievanceRedressal.pdf)
+
+1. Mandatory 48-Hour Resolution for Denial of Service or Cash Demands (Clause 7.2):
+Under official NHA Grievance Redressal Guidelines, any beneficiary grievance related to eligibility, hospitalization, denial of cashless services, or demand for any out-of-pocket cash payment by an Empanelled Health Care Provider (EHCP) or its agents must be resolved within 48 hours of receipt of the complaint.
+
+2. Emergency SOS Grievance Turnaround Time (6 Working Hours):
+All grievances registered while a patient is currently admitted in a hospital are classified by the NHA CGRMS portal as Emergency SOS Grievances. The State Grievance Nodal Officer (SGNO) and District Grievance Nodal Officer (DGNO) must acknowledge and resolve admitted-patient SOS cases within 6 working hours, with automated SMS and email alerts triggered immediately upon registration.
+
+3. Three-Tier Statutory Escalation Timelines (DGNO -> DGRC -> SGRC -> NGRC):
+- Level 1 (DGNO): The District Grievance Nodal Officer (DGNO) must address general grievances within 15 days. If unresolved within 15 days, the CGRMS system automatically escalates the case to the District Grievance Redressal Committee (DGRC) / SGNO.
+- Level 2 (DGRC & SGRC): The District Grievance Redressal Committee (DGRC) has 30 days to pass an order. If dissatisfied, the beneficiary may appeal to the State Grievance Redressal Committee (SGRC) within 30 days.
+- Level 3 (NGRC): If dissatisfied with the SGRC decision, an appeal may be filed before the National Grievance Redressal Committee (NGRC) within 30 days. The decision of the NGRC is final and binding.
+
+4. Unique Grievance Number (UGN) & 30-Day Re-Open Right:
+Every complaint lodged via the CGRMS portal (https://cgrms.pmjay.gov.in) or the 14555 national call centre generates a Unique Grievance Number (UGN) sent via SMS. If a beneficiary is unsatisfied with a closed or discarded grievance, they have the statutory right to re-open the grievance on the CGRMS portal within 30 days from the date of final resolution.
+
+5. Inter-State Portability Grievance Jurisdiction (Clause 7.3):
+If an eligible PM-JAY beneficiary is denied cashless treatment or overcharged while seeking care outside their home State/UT under portability rules, the grievance is officially assigned to the DGNO of the treating State/UT where the hospital is located, while both State Health Agencies (SHAs) coordinate resolution.

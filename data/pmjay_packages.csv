@@ -1,0 +1,40 @@
+Package_Code,Procedure_Name,Medical_Specialty,Indicative_Package_Rate_INR,Key_Inclusions_and_Notes
+MC001A,Coronary Angioplasty + Drug Eluting Stent (PCI),Cardiology,60000 - 100000,Covers NHA price-capped stents catheterization lab hospital stay and 15 days post-op meds
+MC002A,Coronary Artery Bypass Grafting (CABG),Cardiac Surgery,110000 - 200000,3-vessel open/off-pump heart bypass surgery ICU care surgeon fees and diagnostics
+MC003A,Pacemaker Implantation (Single/Dual Chamber),Cardiology,150000 - 250000,Includes pacemaker device cost implantation surgery and post-op cardiac monitoring
+MC004A,Coronary Angiography (Diagnostic),Cardiology,10000 - 15000,Daycare/inpatient diagnostic heart catheterization and contrast dye
+SB050A,Total Knee Replacement (Unilateral),Orthopedics,80000 - 120000,Covers approved orthopedic knee implant surgery 5-7 days stay and physiotherapy
+SB051A,Total Hip Replacement (Unilateral),Orthopedics,90000 - 140000,Covers hip prosthesis implant surgery hospital stay and rehabilitation
+SB030A,Spine Surgery (Microdiscectomy),Orthopedics / Neurosurgery,60000 - 110000,Lumbar/cervical disc decompression surgery imaging and post-op care
+SN010A,Brain Tumor Excision Surgery,Neurosurgery,80000 - 180000,Craniotomy tumor removal neuro-ICU care and pre/post diagnostics
+SN020A,Mechanical Thrombectomy (Acute Ischemic Stroke),Neurosurgery,450000 - 500000,Emergency neuro-interventional clot retrieval device and stroke ICU care
+SU040A,Kidney Transplant Surgery,Nephrology / Urology,290000 - 440000,Covers recipient & donor surgery immunosuppressants and post-transplant ICU
+MN005A,Hemodialysis (Per Session),Nephrology,1200 - 2000,Cashless outpatient/inpatient dialysis session including dialyzer and consumables
+SU015A,RIRS / PCNL Kidney Stone Laser Surgery,Urology,30000 - 65000,Laser lithotripsy stone removal DJ stenting and 1-2 days hospitalization
+SG011A,Laparoscopic Cholecystectomy (Gallbladder Removal),General Surgery,20000 - 35000,Keyhole gallbladder surgery pre-op labs anesthesia and 15 days discharge meds
+SG022A,Inguinal / Umbilical Hernia Repair with Mesh,General Surgery,15000 - 30000,Surgical hernia repair including prosthetic surgical mesh
+SO012A,Modified Radical Mastectomy (Breast Cancer),Oncology,40000 - 70000,Surgical oncology tumor excision lymph node dissection and hospital care
+MO008A,Chemotherapy (Per Cycle),Oncology,5000 - 50000,Covers anticancer drugs infusion administration and supportive care per cycle
+SL010A,Hysterectomy (Open or Laparoscopic),Gynecology,25000 - 50000,Uterus removal surgery pre-op diagnostics and inpatient recovery
+SL002A,Cesarean Section Delivery (C-Section),Obstetrics,9000 - 15000,Surgical delivery anesthesia maternal care and neonatal nursery support
+SE004A,Cataract Surgery (Phacoemulsification + IOL),Ophthalmology,6500 - 25000,Covers foldable intraocular lens (IOL) phaco surgery and post-op eye drops
+SP001A,Neonatal Intensive Care Unit (NICU Per Day),Pediatrics,2000 - 5000,Ventilator support incubator care and emergency newborn medications
+MC008B,Balloon Mitral Valvotomy (BMV),Cardiology,28000 - 40000,"Covers valvuloplasty balloon catheter, cath lab, anesthesia, and inpatient recovery"
+CS005A,Mitral / Aortic Valve Replacement (Single Valve),Cardiac Surgery,110000 - 145000,"Includes prosthetic heart valve implant, heart-lung bypass, ICU stay, and post-op care"
+CS012A,Atrial Septal Defect (ASD) Surgical Closure,Cardiac Surgery,75000 - 95000,"Covers open-heart congenital repair, anesthesia, ICU monitoring, and inpatient stay"
+SB022A,Total Hip Replacement (THR - Cemented / Uncemented),Orthopedics,75000 - 95000,"Includes NHA-approved hip prosthesis implant, surgery, physiotherapy, and 15 days meds"
+SB031A,Arthroscopic ACL Reconstruction (Knee Ligament),Orthopedics,35000 - 48000,"Covers arthroscopy, fixation implants, anesthesia, inpatient bed, and rehab guidance"
+SB041A,Open Reduction & Internal Fixation (ORIF) - Femur Fracture,Orthopedics,25000 - 38000,"Includes orthopedic plates/nails, C-arm imaging, OT charges, and post-op care"
+NS004A,Craniotomy and Evacuation of Subdural / Epidural Hematoma,Neurosurgery,55000 - 80000,"Emergency neurosurgery, ICU ventilator support, CT follow-up, and inpatient stay"
+NS011A,Lumbar Discectomy / Laminectomy for Slip Disc,Neurosurgery,38000 - 52000,"Covers spine decompression surgery, anesthesia, hospital stay, and post-op meds"
+NS018A,Ventriculoperitoneal (VP) Shunt Surgery for Hydrocephalus,Neurosurgery,28000 - 40000,"Includes shunt valve implant, neurosurgical OT, anesthesia, and inpatient care"
+UR003A,Percutaneous Nephrolithotomy (PCNL - Kidney Stone Removal),Nephrology / Urology,25000 - 35000,"Covers endoscopic stone fragmentation, DJ stent, anesthesia, and hospital stay"
+UR009A,Transurethral Resection of Prostate (TURP),Nephrology / Urology,22000 - 32000,"Endoscopic prostate surgery, irrigation fluids, anesthesia, and 15 days post-op meds"
+UR015A,AV Fistula Creation for Chronic Hemodialysis,Nephrology / Urology,8000 - 12000,"Vascular access surgery, Doppler assessment, anesthesia, and day-care/inpatient stay"
+SG018A,Laparoscopic Appendectomy,General Surgery,18000 - 26000,"Covers keyhole appendix removal, anesthesia, pathology, and 15 days post-op meds"
+SG024A,Inguinal Hernia Repair with Mesh (Laparoscopic / Open),General Surgery,16000 - 25000,"Includes surgical prosthetic mesh, OT charges, anesthesia, and inpatient recovery"
+SG029A,Hemorrhoidectomy / Fistulectomy (Anorectal Surgery),General Surgery,12000 - 18000,"Covers surgical excision, spinal anesthesia, hospital stay, and post-op dressings"
+ON002A,Modified Radical Mastectomy (Breast Cancer Surgery),Oncology,35000 - 50000,"Covers oncological resection, histopathology, anesthesia, and inpatient stay"
+ON014A,Chemotherapy Cycle (Standard Protocol - Day Care),Oncology,5000 - 18000,"Includes NHA-listed chemotherapy drugs, infusion administration, and pre-medication"
+GO003A,Total Abdominal / Laparoscopic Hysterectomy,Gynecology / Obstetrics,22000 - 32000,"Covers uterus removal surgery, anesthesia, histopathology, and inpatient care"
+GO009A,Emergency / Elective Cesarean Section (C-Section Delivery),Gynecology / Obstetrics,11500 - 17500,"Covers obstetric surgery, anesthesia, newborn care, and maternal inpatient stay"

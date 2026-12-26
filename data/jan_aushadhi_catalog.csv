@@ -1,0 +1,49 @@
+Generic_Name,Therapeutic_Category,Dosage_Form,JanAushadhi_Price_INR,Branded_Market_Price_INR,Savings_Percentage,Key_Indications
+Atorvastatin 10mg,Cardiovascular,Strip of 10 Tablets,9.5,115.0,91%,High cholesterol prevention of cardiovascular disease
+Atorvastatin 20mg,Cardiovascular,Strip of 10 Tablets,14.5,195.0,93%,Hyperlipidemia and secondary prevention of heart attack
+Rosuvastatin 10mg,Cardiovascular,Strip of 10 Tablets,16.0,185.0,91%,High LDL cholesterol and triglycerides management
+Amlodipine 5mg,Cardiovascular,Strip of 10 Tablets,5.5,44.0,88%,Hypertension high blood pressure and angina
+Telmisartan 40mg,Cardiovascular,Strip of 10 Tablets,12.0,92.0,87%,High blood pressure and cardiovascular risk reduction
+Losartan Potassium 50mg,Cardiovascular,Strip of 10 Tablets,11.0,78.0,86%,Hypertension and diabetic nephropathy
+Metoprolol Succinate 25mg,Cardiovascular,Strip of 10 Tablets,14.0,85.0,84%,Hypertension heart failure and angina pectoris
+Clopidogrel 75mg,Cardiovascular,Strip of 10 Tablets,18.0,110.0,84%,Blood thinner post angioplasty stenting and stroke prevention
+Aspirin Gastro-Resistant 150mg,Cardiovascular,Strip of 14 Tablets,5.16,22.0,77%,Antiplatelet therapy for heart attack and stroke prevention
+Metformin 500mg,Anti-diabetic,Strip of 10 Tablets,6.0,48.0,87%,Type 2 diabetes blood glucose regulation
+Glimepiride 2mg,Anti-diabetic,Strip of 10 Tablets,9.0,75.0,88%,Type 2 diabetes mellitus blood sugar control
+Teneligliptin 20mg,Anti-diabetic,Strip of 10 Tablets,22.0,135.0,84%,DPP-4 inhibitor for Type 2 diabetes management
+Sitagliptin 50mg,Anti-diabetic,Strip of 10 Tablets,38.0,240.0,84%,Type 2 diabetes glycemic control
+Insulin Glargine 100 IU/ml,Anti-diabetic,3ml Cartridge,165.0,650.0,74%,Long-acting basal insulin for Type 1 and Type 2 diabetes
+Paracetamol 650mg,Analgesic/Antipyretic,Strip of 10 Tablets,7.5,34.0,78%,Fever mild to moderate pain relief
+Aceclofenac 100mg + Paracetamol 325mg,Analgesic/Anti-inflammatory,Strip of 10 Tablets,10.32,72.0,86%,Joint pain arthritis and musculoskeletal inflammation
+Diclofenac Sodium 50mg,Analgesic/Anti-inflammatory,Strip of 10 Tablets,5.68,38.0,85%,Acute pain osteoarthritis and spondylitis
+Pregabalin 75mg,Central Nervous System,Strip of 10 Capsules,22.69,165.0,86%,Neuropathic nerve pain and fibromyalgia
+Azithromycin 500mg,Antibiotic,Strip of 3 Tablets,24.0,128.0,81%,Bacterial respiratory throat and skin infections
+Amoxicillin 500mg + Clavulanic Acid 125mg,Antibiotic,Strip of 6 Tablets,36.0,135.0,73%,Broad spectrum bacterial infections sinusitis and UTI
+Cefixime 200mg,Antibiotic,Strip of 10 Tablets,45.0,195.0,77%,Typhoid bacterial UTI and respiratory tract infections
+Ciprofloxacin 500mg,Antibiotic,Strip of 10 Tablets,16.5,65.0,75%,Urinary tract infections and bacterial gastroenteritis
+Pantoprazole 40mg,Gastrointestinal,Strip of 10 Tablets,14.0,105.0,86%,GERD acid reflux and peptic ulcers
+Pantoprazole 40mg + Domperidone 30mg,Gastrointestinal,Strip of 10 Capsules,21.0,145.0,86%,Acidity reflux with nausea and bloating
+Omeprazole 20mg,Gastrointestinal,Strip of 10 Capsules,8.5,55.0,85%,Gastric acid reduction and heartburn
+Ondansetron 4mg,Gastrointestinal,Strip of 10 Tablets,7.0,52.0,87%,Nausea and vomiting control
+Montelukast 10mg + Levocetirizine 5mg,Respiratory/Allergy,Strip of 10 Tablets,18.5,140.0,86%,Allergic rhinitis sneezing and asthma prophylaxis
+Cetirizine 10mg,Respiratory/Allergy,Strip of 10 Tablets,4.5,24.0,81%,Seasonal allergies hives and itching
+Salbutamol Inhaler 100mcg,Respiratory,200 Metered Doses Inhaler,68.0,165.0,59%,Asthma bronchospasm and COPD rescue relief
+Levothyroxine 50mcg,Endocrine/Thyroid,Bottle of 100 Tablets,28.0,125.0,78%,Hypothyroidism thyroid hormone replacement
+Levothyroxine 100mcg,Endocrine/Thyroid,Bottle of 100 Tablets,34.0,155.0,78%,Hypothyroidism management
+Vitamin D3 Cholecalciferol 60000 IU,Vitamins/Supplements,Strip of 4 Capsules,24.0,130.0,82%,Vitamin D deficiency and bone health
+Calcium 500mg + Vitamin D3 250 IU,Vitamins/Supplements,Strip of 15 Tablets,16.0,98.0,84%,Osteoporosis calcium supplementation
+Ferrous Ascorbate + Folic Acid,Vitamins/Supplements,Strip of 10 Tablets,18.0,115.0,84%,Iron deficiency anemia and pregnancy supplementation
+Losartan 50mg,Cardiovascular,Strip of 10 Tablets,14.0,92.0,85%,Hypertension and diabetic kidney protection
+Ramipril 5mg,Cardiovascular,Strip of 10 Tablets,15.0,118.0,87%,High blood pressure and post-heart attack care
+Metoprolol Succinate 50mg,Cardiovascular,Strip of 10 Tablets,18.0,125.0,86%,"Hypertension, angina, and heart rate control"
+Aspirin 75mg Gastro-Resistant,Cardiovascular,Strip of 14 Tablets,5.0,22.0,77%,Low-dose cardioprotective blood thinner
+Sitagliptin 100mg,Anti-diabetic,Strip of 10 Tablets,48.0,290.0,83%,DPP-4 inhibitor for Type 2 diabetes management
+Vildagliptin 50mg,Anti-diabetic,Strip of 10 Tablets,28.0,185.0,85%,Type 2 diabetes glycemic control
+Doxycycline 100mg,Antibiotic,Strip of 10 Capsules,14.0,88.0,84%,"Bacterial respiratory, skin, and vector-borne infections"
+Rabeprazole 20mg,Gastrointestinal,Strip of 10 Tablets,12.0,110.0,89%,"GERD, acid reflux, and peptic ulcer healing"
+Domperidone 10mg + Pantoprazole 40mg,Gastrointestinal,Strip of 10 Capsules,18.0,145.0,88%,Acidity with nausea and gastric reflux
+Salbutamol 100mcg Inhaler,Respiratory/Allergy,200 Metered Doses,68.0,165.0,59%,Bronchodilator inhaler for acute asthma relief
+Budesonide 200mcg Inhaler,Respiratory/Allergy,200 Metered Doses,135.0,360.0,63%,Maintenance corticosteroid inhaler for asthma and COPD
+Calcium Carbonate 500mg + Vitamin D3 250 IU,Vitamins/Supplements,Strip of 15 Tablets,16.0,115.0,86%,Bone strength and osteoporosis prevention
+Methylcobalamin 1500mcg,Vitamins/Supplements,Strip of 10 Tablets,22.0,148.0,85%,Vitamin B12 deficiency and diabetic neuropathy support
+Ferrous Ascorbate 100mg + Folic Acid 1.5mg,Vitamins/Supplements,Strip of 10 Tablets,19.0,132.0,86%,Iron deficiency anemia and antenatal supplementation
