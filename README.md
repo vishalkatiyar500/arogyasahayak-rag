@@ -48,13 +48,23 @@ Streamlit UI (Grounded Answer + Latency Telemetry + Expandable Source Chunks)
 
 ---
 
+---
+
 ## ⚠️ Disclaimer
 
-This project is built for educational, portfolio, and informational decision-support purposes using publicly available policy guidelines and indicative catalog data. It does not constitute medical, legal, or insurance advice—verify final treatment rates, eligibility, and grievances with an authorized healthcare provider or on-duty Ayushman Mitra.
+> This project is built for **educational, portfolio, and informational decision-support purposes**  
+> using publicly available policy guidelines and indicative catalog data.  
+>  
+> It does not constitute medical, legal, or insurance advice—please verify final treatment rates,  
+> eligibility, and grievances with an authorized healthcare provider or on-duty Ayushman Mitra.
 
 ---
 
-## 👤 Author
+## 👨‍💻 Author
 
 **Vishal Katiyar**  
 MBA (Business Analytics), University of Hyderabad  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishalkatiyar500)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vishalkatiyar500)
+
