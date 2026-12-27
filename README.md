@@ -45,11 +45,13 @@ Google Gemini Flash (temperature = 0.1, automatic fallback chain)
         │
         ▼
 Streamlit UI (Grounded Answer + Latency Telemetry + Expandable Source Chunks)
-
----
-
----
 ```
+## 🖼️ App Preview
+
+<p align="center">
+  <img src="assets/demo.png" alt="ArogyaSahayak-RAG Demo" width="850">
+</p>
+
 ## ⚠️ Disclaimer
 
 > This project is built for **educational, portfolio, and informational decision-support purposes**  
