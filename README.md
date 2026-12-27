@@ -48,9 +48,16 @@ Streamlit UI (Grounded Answer + Latency Telemetry + Expandable Source Chunks)
 ```
 ## 🖼️ App Preview
 
-<p align="center">
-  <img src="assets/demo.png" alt="ArogyaSahayak-RAG Demo" width="850">
-</p>
+<table>
+  <tr>
+    <td><img src="assets/1.jpg" alt="App Screenshot 1" width="420"></td>
+    <td><img src="assets/2.jpg" alt="App Screenshot 2" width="420"></td>
+  </tr>
+  <tr>
+    <td><img src="assets/3.jpg" alt="App Screenshot 3" width="420"></td>
+    <td><img src="assets/4.jpg" alt="App Screenshot 4" width="420"></td>
+  </tr>
+</table>
 
 ## ⚠️ Disclaimer
 
